@@ -1,0 +1,10 @@
+Name: Alice
+Age:  20
+GPA:  3.85
+---
+Name: Bob
+Age:  22
+GPA:  3.60
+Name: Carol
+Age:  21
+GPA:  3.70
